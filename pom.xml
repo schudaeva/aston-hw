@@ -6,14 +6,15 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>user-service-spring</artifactId>
+    <artifactId>spring-user-service</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
 
-    <name>User Service Spring Parent</name>
-    <description>Parent module for user-service and notification-service</description>
-
     <modules>
+        <module>common</module>
+        <module>config-server</module>
+        <module>discovery-server</module>
+        <module>api-gateway</module>
         <module>user-service</module>
         <module>notification-service</module>
     </modules>
@@ -27,8 +28,19 @@
 
     <properties>
         <java.version>17</java.version>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <spring-cloud.version>2023.0.1</spring-cloud.version>
     </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.cloud</groupId>
+                <artifactId>spring-cloud-dependencies</artifactId>
+                <version>${spring-cloud.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
 </project>

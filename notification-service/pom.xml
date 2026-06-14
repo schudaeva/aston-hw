@@ -7,7 +7,7 @@
 
     <parent>
         <groupId>com.example</groupId>
-        <artifactId>user-service-spring</artifactId>
+        <artifactId>spring-user-service</artifactId>
         <version>1.0.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
